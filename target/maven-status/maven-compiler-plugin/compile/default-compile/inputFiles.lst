@@ -1,0 +1,8 @@
+C:\practice\fintan-claude-code-guide\src\main\java\com\example\taskapi\application\service\TaskService.java
+C:\practice\fintan-claude-code-guide\src\main\java\com\example\taskapi\domain\exception\TaskNotFoundException.java
+C:\practice\fintan-claude-code-guide\src\main\java\com\example\taskapi\domain\model\Task.java
+C:\practice\fintan-claude-code-guide\src\main\java\com\example\taskapi\infrastructure\mapper\TaskMapper.java
+C:\practice\fintan-claude-code-guide\src\main\java\com\example\taskapi\presentation\controller\TaskController.java
+C:\practice\fintan-claude-code-guide\src\main\java\com\example\taskapi\presentation\dto\ErrorResponse.java
+C:\practice\fintan-claude-code-guide\src\main\java\com\example\taskapi\presentation\exception\GlobalExceptionHandler.java
+C:\practice\fintan-claude-code-guide\src\main\java\com\example\taskapi\TaskApiApplication.java

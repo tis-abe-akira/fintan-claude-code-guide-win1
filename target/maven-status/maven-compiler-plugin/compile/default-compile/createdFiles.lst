@@ -1,0 +1,8 @@
+com\example\taskapi\domain\exception\TaskNotFoundException.class
+com\example\taskapi\application\service\TaskService.class
+com\example\taskapi\domain\model\Task.class
+com\example\taskapi\presentation\controller\TaskController.class
+com\example\taskapi\TaskApiApplication.class
+com\example\taskapi\presentation\dto\ErrorResponse.class
+com\example\taskapi\infrastructure\mapper\TaskMapper.class
+com\example\taskapi\presentation\exception\GlobalExceptionHandler.class

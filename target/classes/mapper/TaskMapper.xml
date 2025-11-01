@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+
+<mapper namespace="com.example.taskapi.infrastructure.mapper.TaskMapper">
+
+    <!-- ResultMap定義: データベースのカラム名とJavaのフィールド名をマッピング -->
+    <resultMap id="taskResultMap" type="com.example.taskapi.domain.model.Task">
+        <id property="id" column="id"/>
+        <result property="title" column="title"/>
+        <result property="description" column="description"/>
+        <result property="completed" column="completed"/>
+        <result property="createdAt" column="created_at"/>
+        <result property="updatedAt" column="updated_at"/>
+    </resultMap>
+
+    <!-- 基本的なCRUD操作 -->
+
+    <!-- IDで検索 -->
+    <select id="findById" resultMap="taskResultMap">
+        SELECT id, title, description, completed, created_at, updated_at
+        FROM tasks
+        WHERE id = #{id}
+    </select>
+
+    <!-- 全件取得 -->
+    <select id="findAll" resultMap="taskResultMap">
+        SELECT id, title, description, completed, created_at, updated_at
+        FROM tasks
+        ORDER BY id
+    </select>
+
+    <!-- 新規作成 -->
+    <insert id="insert" parameterType="com.example.taskapi.domain.model.Task"
+            useGeneratedKeys="true" keyProperty="id">
+        INSERT INTO tasks (title, description, completed, created_at, updated_at)
+        VALUES (#{title}, #{description}, #{completed}, CURRENT_TIMESTAMP, CURRENT_TIMESTAMP)
+    </insert>
+
+    <!-- 更新 -->
+    <update id="update" parameterType="com.example.taskapi.domain.model.Task">
+        UPDATE tasks
+        SET title = #{title},
+            description = #{description},
+            completed = #{completed},
+            updated_at = CURRENT_TIMESTAMP
+        WHERE id = #{id}
+    </update>
+
+    <!-- 削除 -->
+    <delete id="deleteById">
+        DELETE FROM tasks
+        WHERE id = #{id}
+    </delete>
+
+    <!-- カスタムメソッド -->
+
+    <!-- 完了状態で検索 -->
+    <select id="findByCompleted" resultMap="taskResultMap">
+        SELECT id, title, description, completed, created_at, updated_at
+        FROM tasks
+        WHERE completed = #{completed}
+        ORDER BY created_at DESC
+    </select>
+
+    <!-- タイトルで部分一致検索 -->
+    <select id="findByTitleContaining" resultMap="taskResultMap">
+        SELECT id, title, description, completed, created_at, updated_at
+        FROM tasks
+        WHERE title LIKE CONCAT('%', #{title}, '%')
+        ORDER BY created_at DESC
+    </select>
+
+    <!-- 作成日時で並び替え -->
+    <select id="findAllOrderByCreatedAt" resultMap="taskResultMap">
+        SELECT id, title, description, completed, created_at, updated_at
+        FROM tasks
+        ORDER BY
+        <choose>
+            <when test="order == 'DESC'">
+                created_at DESC
+            </when>
+            <otherwise>
+                created_at ASC
+            </otherwise>
+        </choose>
+    </select>
+
+</mapper>
