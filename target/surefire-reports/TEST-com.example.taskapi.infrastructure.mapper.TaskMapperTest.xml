@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" version="3.0.2" name="com.example.taskapi.infrastructure.mapper.TaskMapperTest" time="3.481" tests="17" errors="0" skipped="0" failures="0">
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" version="3.0.2" name="com.example.taskapi.infrastructure.mapper.TaskMapperTest" time="6.094" tests="17" errors="0" skipped="0" failures="0">
   <properties>
     <property name="java.specification.version" value="21"/>
     <property name="sun.cpu.isalist" value="amd64"/>
@@ -17,7 +17,7 @@
     <property name="sun.java.launcher" value="SUN_STANDARD"/>
     <property name="user.country" value="JP"/>
     <property name="sun.boot.library.path" value="C:\Program Files\Amazon Corretto\jdk21.0.9_10\bin"/>
-    <property name="sun.java.command" value="C:\Users\tie190004\AppData\Local\Temp\surefire14830370500705770541\surefirebooter-20251101112219682_3.jar C:\Users\tie190004\AppData\Local\Temp\surefire14830370500705770541 2025-11-01T11-22-19_512-jvmRun1 surefire-20251101112219682_1tmp surefire_0-20251101112219682_2tmp"/>
+    <property name="sun.java.command" value="C:\Users\tie190004\AppData\Local\Temp\surefire8257258089741527261\surefirebooter-20251101113707689_3.jar C:\Users\tie190004\AppData\Local\Temp\surefire8257258089741527261 2025-11-01T11-37-07_573-jvmRun1 surefire-20251101113707689_1tmp surefire_0-20251101113707689_2tmp"/>
     <property name="jdk.debug" value="release"/>
     <property name="surefire.test.class.path" value="C:\practice\fintan-claude-code-guide\target\test-classes;C:\practice\fintan-claude-code-guide\target\classes;C:\Users\tie190004\.m2\repository\org\springframework\boot\spring-boot-starter-web\3.4.0\spring-boot-starter-web-3.4.0.jar;C:\Users\tie190004\.m2\repository\org\springframework\boot\spring-boot-starter\3.4.0\spring-boot-starter-3.4.0.jar;C:\Users\tie190004\.m2\repository\org\springframework\boot\spring-boot\3.4.0\spring-boot-3.4.0.jar;C:\Users\tie190004\.m2\repository\org\springframework\boot\spring-boot-autoconfigure\3.4.0\spring-boot-autoconfigure-3.4.0.jar;C:\Users\tie190004\.m2\repository\org\springframework\boot\spring-boot-starter-logging\3.4.0\spring-boot-starter-logging-3.4.0.jar;C:\Users\tie190004\.m2\repository\ch\qos\logback\logback-classic\1.5.12\logback-classic-1.5.12.jar;C:\Users\tie190004\.m2\repository\ch\qos\logback\logback-core\1.5.12\logback-core-1.5.12.jar;C:\Users\tie190004\.m2\repository\org\apache\logging\log4j\log4j-to-slf4j\2.24.1\log4j-to-slf4j-2.24.1.jar;C:\Users\tie190004\.m2\repository\org\apache\logging\log4j\log4j-api\2.24.1\log4j-api-2.24.1.jar;C:\Users\tie190004\.m2\repository\org\slf4j\jul-to-slf4j\2.0.16\jul-to-slf4j-2.0.16.jar;C:\Users\tie190004\.m2\repository\jakarta\annotation\jakarta.annotation-api\2.1.1\jakarta.annotation-api-2.1.1.jar;C:\Users\tie190004\.m2\repository\org\yaml\snakeyaml\2.3\snakeyaml-2.3.jar;C:\Users\tie190004\.m2\repository\org\springframework\boot\spring-boot-starter-json\3.4.0\spring-boot-starter-json-3.4.0.jar;C:\Users\tie190004\.m2\repository\com\fasterxml\jackson\core\jackson-databind\2.18.1\jackson-databind-2.18.1.jar;C:\Users\tie190004\.m2\repository\com\fasterxml\jackson\datatype\jackson-datatype-jdk8\2.18.1\jackson-datatype-jdk8-2.18.1.jar;C:\Users\tie190004\.m2\repository\com\fasterxml\jackson\module\jackson-module-parameter-names\2.18.1\jackson-module-parameter-names-2.18.1.jar;C:\Users\tie190004\.m2\repository\org\springframework\boot\spring-boot-starter-tomcat\3.4.0\spring-boot-starter-tomcat-3.4.0.jar;C:\Users\tie190004\.m2\repository\org\apache\tomcat\embed\tomcat-embed-core\10.1.33\tomcat-embed-core-10.1.33.jar;C:\Users\tie190004\.m2\repository\org\apache\tomcat\embed\tomcat-embed-websocket\10.1.33\tomcat-embed-websocket-10.1.33.jar;C:\Users\tie190004\.m2\repository\org\springframework\spring-web\6.2.0\spring-web-6.2.0.jar;C:\Users\tie190004\.m2\repository\org\springframework\spring-beans\6.2.0\spring-beans-6.2.0.jar;C:\Users\tie190004\.m2\repository\io\micrometer\micrometer-observation\1.14.1\micrometer-observation-1.14.1.jar;C:\Users\tie190004\.m2\repository\io\micrometer\micrometer-commons\1.14.1\micrometer-commons-1.14.1.jar;C:\Users\tie190004\.m2\repository\org\springframework\spring-webmvc\6.2.0\spring-webmvc-6.2.0.jar;C:\Users\tie190004\.m2\repository\org\springframework\spring-aop\6.2.0\spring-aop-6.2.0.jar;C:\Users\tie190004\.m2\repository\org\springframework\spring-context\6.2.0\spring-context-6.2.0.jar;C:\Users\tie190004\.m2\repository\org\springframework\spring-expression\6.2.0\spring-expression-6.2.0.jar;C:\Users\tie190004\.m2\repository\org\springframework\boot\spring-boot-starter-validation\3.4.0\spring-boot-starter-validation-3.4.0.jar;C:\Users\tie190004\.m2\repository\org\apache\tomcat\embed\tomcat-embed-el\10.1.33\tomcat-embed-el-10.1.33.jar;C:\Users\tie190004\.m2\repository\org\hibernate\validator\hibernate-validator\8.0.1.Final\hibernate-validator-8.0.1.Final.jar;C:\Users\tie190004\.m2\repository\jakarta\validation\jakarta.validation-api\3.0.2\jakarta.validation-api-3.0.2.jar;C:\Users\tie190004\.m2\repository\org\jboss\logging\jboss-logging\3.6.1.Final\jboss-logging-3.6.1.Final.jar;C:\Users\tie190004\.m2\repository\com\fasterxml\classmate\1.7.0\classmate-1.7.0.jar;C:\Users\tie190004\.m2\repository\org\mybatis\spring\boot\mybatis-spring-boot-starter\3.0.3\mybatis-spring-boot-starter-3.0.3.jar;C:\Users\tie190004\.m2\repository\org\springframework\boot\spring-boot-starter-jdbc\3.4.0\spring-boot-starter-jdbc-3.4.0.jar;C:\Users\tie190004\.m2\repository\com\zaxxer\HikariCP\5.1.0\HikariCP-5.1.0.jar;C:\Users\tie190004\.m2\repository\org\springframework\spring-jdbc\6.2.0\spring-jdbc-6.2.0.jar;C:\Users\tie190004\.m2\repository\org\mybatis\spring\boot\mybatis-spring-boot-autoconfigure\3.0.3\mybatis-spring-boot-autoconfigure-3.0.3.jar;C:\Users\tie190004\.m2\repository\org\mybatis\mybatis\3.5.14\mybatis-3.5.14.jar;C:\Users\tie190004\.m2\repository\org\mybatis\mybatis-spring\3.0.3\mybatis-spring-3.0.3.jar;C:\Users\tie190004\.m2\repository\com\h2database\h2\2.3.232\h2-2.3.232.jar;C:\Users\tie190004\.m2\repository\org\flywaydb\flyway-core\10.20.1\flyway-core-10.20.1.jar;C:\Users\tie190004\.m2\repository\com\fasterxml\jackson\dataformat\jackson-dataformat-toml\2.18.1\jackson-dataformat-toml-2.18.1.jar;C:\Users\tie190004\.m2\repository\com\fasterxml\jackson\core\jackson-core\2.18.1\jackson-core-2.18.1.jar;C:\Users\tie190004\.m2\repository\com\fasterxml\jackson\datatype\jackson-datatype-jsr310\2.18.1\jackson-datatype-jsr310-2.18.1.jar;C:\Users\tie190004\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.18.1\jackson-annotations-2.18.1.jar;C:\Users\tie190004\.m2\repository\org\springframework\boot\spring-boot-starter-test\3.4.0\spring-boot-starter-test-3.4.0.jar;C:\Users\tie190004\.m2\repository\org\springframework\boot\spring-boot-test\3.4.0\spring-boot-test-3.4.0.jar;C:\Users\tie190004\.m2\repository\org\springframework\boot\spring-boot-test-autoconfigure\3.4.0\spring-boot-test-autoconfigure-3.4.0.jar;C:\Users\tie190004\.m2\repository\com\jayway\jsonpath\json-path\2.9.0\json-path-2.9.0.jar;C:\Users\tie190004\.m2\repository\org\slf4j\slf4j-api\2.0.16\slf4j-api-2.0.16.jar;C:\Users\tie190004\.m2\repository\jakarta\xml\bind\jakarta.xml.bind-api\4.0.2\jakarta.xml.bind-api-4.0.2.jar;C:\Users\tie190004\.m2\repository\jakarta\activation\jakarta.activation-api\2.1.3\jakarta.activation-api-2.1.3.jar;C:\Users\tie190004\.m2\repository\net\minidev\json-smart\2.5.1\json-smart-2.5.1.jar;C:\Users\tie190004\.m2\repository\net\minidev\accessors-smart\2.5.1\accessors-smart-2.5.1.jar;C:\Users\tie190004\.m2\repository\org\ow2\asm\asm\9.6\asm-9.6.jar;C:\Users\tie190004\.m2\repository\org\assertj\assertj-core\3.26.3\assertj-core-3.26.3.jar;C:\Users\tie190004\.m2\repository\net\bytebuddy\byte-buddy\1.15.10\byte-buddy-1.15.10.jar;C:\Users\tie190004\.m2\repository\org\awaitility\awaitility\4.2.2\awaitility-4.2.2.jar;C:\Users\tie190004\.m2\repository\org\hamcrest\hamcrest\2.2\hamcrest-2.2.jar;C:\Users\tie190004\.m2\repository\org\junit\jupiter\junit-jupiter\5.11.3\junit-jupiter-5.11.3.jar;C:\Users\tie190004\.m2\repository\org\junit\jupiter\junit-jupiter-api\5.11.3\junit-jupiter-api-5.11.3.jar;C:\Users\tie190004\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\tie190004\.m2\repository\org\junit\platform\junit-platform-commons\1.11.3\junit-platform-commons-1.11.3.jar;C:\Users\tie190004\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\tie190004\.m2\repository\org\junit\jupiter\junit-jupiter-params\5.11.3\junit-jupiter-params-5.11.3.jar;C:\Users\tie190004\.m2\repository\org\junit\jupiter\junit-jupiter-engine\5.11.3\junit-jupiter-engine-5.11.3.jar;C:\Users\tie190004\.m2\repository\org\junit\platform\junit-platform-engine\1.11.3\junit-platform-engine-1.11.3.jar;C:\Users\tie190004\.m2\repository\org\mockito\mockito-core\5.14.2\mockito-core-5.14.2.jar;C:\Users\tie190004\.m2\repository\net\bytebuddy\byte-buddy-agent\1.15.10\byte-buddy-agent-1.15.10.jar;C:\Users\tie190004\.m2\repository\org\objenesis\objenesis\3.3\objenesis-3.3.jar;C:\Users\tie190004\.m2\repository\org\mockito\mockito-junit-jupiter\5.14.2\mockito-junit-jupiter-5.14.2.jar;C:\Users\tie190004\.m2\repository\org\skyscreamer\jsonassert\1.5.3\jsonassert-1.5.3.jar;C:\Users\tie190004\.m2\repository\com\vaadin\external\google\android-json\0.0.20131108.vaadin1\android-json-0.0.20131108.vaadin1.jar;C:\Users\tie190004\.m2\repository\org\springframework\spring-core\6.2.0\spring-core-6.2.0.jar;C:\Users\tie190004\.m2\repository\org\springframework\spring-jcl\6.2.0\spring-jcl-6.2.0.jar;C:\Users\tie190004\.m2\repository\org\springframework\spring-test\6.2.0\spring-test-6.2.0.jar;C:\Users\tie190004\.m2\repository\org\xmlunit\xmlunit-core\2.10.0\xmlunit-core-2.10.0.jar;C:\Users\tie190004\.m2\repository\org\mybatis\spring\boot\mybatis-spring-boot-starter-test\3.0.3\mybatis-spring-boot-starter-test-3.0.3.jar;C:\Users\tie190004\.m2\repository\org\mybatis\spring\boot\mybatis-spring-boot-test-autoconfigure\3.0.3\mybatis-spring-boot-test-autoconfigure-3.0.3.jar;C:\Users\tie190004\.m2\repository\org\springframework\spring-tx\6.2.0\spring-tx-6.2.0.jar;"/>
     <property name="sun.cpu.endian" value="little"/>
@@ -34,7 +34,7 @@
     <property name="java.specification.name" value="Java Platform API Specification"/>
     <property name="FILE_LOG_CHARSET" value="UTF-8"/>
     <property name="java.awt.headless" value="true"/>
-    <property name="surefire.real.class.path" value="C:\Users\tie190004\AppData\Local\Temp\surefire14830370500705770541\surefirebooter-20251101112219682_3.jar"/>
+    <property name="surefire.real.class.path" value="C:\Users\tie190004\AppData\Local\Temp\surefire8257258089741527261\surefirebooter-20251101113707689_3.jar"/>
     <property name="user.script" value=""/>
     <property name="polyglot.engine.WarnInterpreterOnly" value="false"/>
     <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
@@ -55,7 +55,7 @@
     <property name="user.dir" value="C:\practice\fintan-claude-code-guide"/>
     <property name="os.arch" value="amd64"/>
     <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
-    <property name="PID" value="42600"/>
+    <property name="PID" value="45044"/>
     <property name="sun.os.patch.level" value=""/>
     <property name="CONSOLE_LOG_CHARSET" value="UTF-8"/>
     <property name="native.encoding" value="MS932"/>
@@ -68,9 +68,9 @@
     <property name="java.class.version" value="65.0"/>
     <property name="LOGGED_APPLICATION_NAME" value="[task-api-test] "/>
   </properties>
-  <testcase name="testFindByCompleted_False" classname="com.example.taskapi.infrastructure.mapper.TaskMapperTest" time="0.156">
-    <system-out><![CDATA[11:22:22.450 [main] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [com.example.taskapi.infrastructure.mapper.TaskMapperTest]: TaskMapperTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
-11:22:22.624 [main] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration com.example.taskapi.TaskApiApplication for test class com.example.taskapi.infrastructure.mapper.TaskMapperTest
+  <testcase name="testFindByCompleted_False" classname="com.example.taskapi.infrastructure.mapper.TaskMapperTest" time="0.191">
+    <system-out><![CDATA[11:37:12.739 [main] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [com.example.taskapi.infrastructure.mapper.TaskMapperTest]: TaskMapperTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+11:37:13.134 [main] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration com.example.taskapi.TaskApiApplication for test class com.example.taskapi.infrastructure.mapper.TaskMapperTest
 
   .   ____          _            __ _ _
  /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
@@ -81,258 +81,258 @@
 
  :: Spring Boot ::                (v3.4.0)
 
-2025-11-01T11:22:23.207+09:00  INFO 42600 --- [task-api-test] [           main] c.e.t.i.mapper.TaskMapperTest            : Starting TaskMapperTest using Java 21.0.9 with PID 42600 (started by tie190004 in C:\practice\fintan-claude-code-guide)
-2025-11-01T11:22:23.207+09:00 DEBUG 42600 --- [task-api-test] [           main] c.e.t.i.mapper.TaskMapperTest            : Running with Spring Boot v3.4.0, Spring v6.2.0
-2025-11-01T11:22:23.210+09:00  INFO 42600 --- [task-api-test] [           main] c.e.t.i.mapper.TaskMapperTest            : No active profile set, falling back to 1 default profile: "default"
-2025-11-01T11:22:23.682+09:00 DEBUG 42600 --- [task-api-test] [           main] o.m.s.b.a.MybatisAutoConfiguration       : Searching for mappers annotated with @Mapper
-2025-11-01T11:22:23.682+09:00 DEBUG 42600 --- [task-api-test] [           main] o.m.s.b.a.MybatisAutoConfiguration       : Using auto-configuration base package 'com.example.taskapi'
-2025-11-01T11:22:23.802+09:00 DEBUG 42600 --- [task-api-test] [           main] o.m.s.mapper.ClassPathMapperScanner      : Identified candidate component class: file [C:\practice\fintan-claude-code-guide\target\classes\com\example\taskapi\infrastructure\mapper\TaskMapper.class]
-2025-11-01T11:22:23.802+09:00 DEBUG 42600 --- [task-api-test] [           main] o.m.s.mapper.ClassPathMapperScanner      : Creating MapperFactoryBean with name 'taskMapper' and 'com.example.taskapi.infrastructure.mapper.TaskMapper' mapperInterface
-2025-11-01T11:22:24.025+09:00 DEBUG 42600 --- [task-api-test] [           main] o.m.s.b.a.MybatisAutoConfiguration       : Not found configuration for registering mapper bean using @MapperScan, MapperFactoryBean and MapperScannerConfigurer.
-2025-11-01T11:22:24.280+09:00 DEBUG 42600 --- [task-api-test] [           main] o.mybatis.spring.SqlSessionFactoryBean   : Parsed mapper file: 'file [C:\practice\fintan-claude-code-guide\target\classes\mapper\TaskMapper.xml]'
-2025-11-01T11:22:24.852+09:00  WARN 42600 --- [task-api-test] [           main] o.f.c.internal.database.base.Database    : Flyway upgrade recommended: H2 2.3.232 is newer than this version of Flyway and support has not been tested. The latest supported version of H2 is 2.2.224.
-2025-11-01T11:22:25.143+09:00  INFO 42600 --- [task-api-test] [           main] c.e.t.i.mapper.TaskMapperTest            : Started TaskMapperTest in 2.413 seconds (process running for 5.259)
-2025-11-01T11:22:25.241+09:00 DEBUG 42600 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Creating a new SqlSession
-2025-11-01T11:22:25.241+09:00 DEBUG 42600 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Registering transaction synchronization for SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@1a06602f]
-2025-11-01T11:22:25.258+09:00 DEBUG 42600 --- [task-api-test] [           main] o.m.s.t.SpringManagedTransaction         : JDBC Connection [HikariProxyConnection@1874622547 wrapping conn0: url=jdbc:h2:mem:testdb user=SA] will be managed by Spring
-2025-11-01T11:22:25.264+09:00 DEBUG 42600 --- [task-api-test] [           main] c.e.t.i.m.TaskMapper.findByCompleted     : ==>  Preparing: SELECT id, title, description, completed, created_at, updated_at FROM tasks WHERE completed = ? ORDER BY created_at DESC
-2025-11-01T11:22:25.282+09:00 DEBUG 42600 --- [task-api-test] [           main] c.e.t.i.m.TaskMapper.findByCompleted     : ==> Parameters: false(Boolean)
-2025-11-01T11:22:25.307+09:00 DEBUG 42600 --- [task-api-test] [           main] c.e.t.i.m.TaskMapper.findByCompleted     : <==      Total: 2
-2025-11-01T11:22:25.307+09:00 DEBUG 42600 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Releasing transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@1a06602f]
-2025-11-01T11:22:25.315+09:00 DEBUG 42600 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Transaction synchronization deregistering SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@1a06602f]
-2025-11-01T11:22:25.315+09:00 DEBUG 42600 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Transaction synchronization closing SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@1a06602f]
+2025-11-01T11:37:14.251+09:00  INFO 45044 --- [task-api-test] [           main] c.e.t.i.mapper.TaskMapperTest            : Starting TaskMapperTest using Java 21.0.9 with PID 45044 (started by tie190004 in C:\practice\fintan-claude-code-guide)
+2025-11-01T11:37:14.254+09:00 DEBUG 45044 --- [task-api-test] [           main] c.e.t.i.mapper.TaskMapperTest            : Running with Spring Boot v3.4.0, Spring v6.2.0
+2025-11-01T11:37:14.254+09:00  INFO 45044 --- [task-api-test] [           main] c.e.t.i.mapper.TaskMapperTest            : No active profile set, falling back to 1 default profile: "default"
+2025-11-01T11:37:15.202+09:00 DEBUG 45044 --- [task-api-test] [           main] o.m.s.b.a.MybatisAutoConfiguration       : Searching for mappers annotated with @Mapper
+2025-11-01T11:37:15.202+09:00 DEBUG 45044 --- [task-api-test] [           main] o.m.s.b.a.MybatisAutoConfiguration       : Using auto-configuration base package 'com.example.taskapi'
+2025-11-01T11:37:15.361+09:00 DEBUG 45044 --- [task-api-test] [           main] o.m.s.mapper.ClassPathMapperScanner      : Identified candidate component class: file [C:\practice\fintan-claude-code-guide\target\classes\com\example\taskapi\infrastructure\mapper\TaskMapper.class]
+2025-11-01T11:37:15.363+09:00 DEBUG 45044 --- [task-api-test] [           main] o.m.s.mapper.ClassPathMapperScanner      : Creating MapperFactoryBean with name 'taskMapper' and 'com.example.taskapi.infrastructure.mapper.TaskMapper' mapperInterface
+2025-11-01T11:37:15.765+09:00 DEBUG 45044 --- [task-api-test] [           main] o.m.s.b.a.MybatisAutoConfiguration       : Not found configuration for registering mapper bean using @MapperScan, MapperFactoryBean and MapperScannerConfigurer.
+2025-11-01T11:37:16.151+09:00 DEBUG 45044 --- [task-api-test] [           main] o.mybatis.spring.SqlSessionFactoryBean   : Parsed mapper file: 'file [C:\practice\fintan-claude-code-guide\target\classes\mapper\TaskMapper.xml]'
+2025-11-01T11:37:17.281+09:00  WARN 45044 --- [task-api-test] [           main] o.f.c.internal.database.base.Database    : Flyway upgrade recommended: H2 2.3.232 is newer than this version of Flyway and support has not been tested. The latest supported version of H2 is 2.2.224.
+2025-11-01T11:37:17.642+09:00  INFO 45044 --- [task-api-test] [           main] c.e.t.i.mapper.TaskMapperTest            : Started TaskMapperTest in 4.331 seconds (process running for 9.805)
+2025-11-01T11:37:17.747+09:00 DEBUG 45044 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Creating a new SqlSession
+2025-11-01T11:37:17.754+09:00 DEBUG 45044 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Registering transaction synchronization for SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@1b2af5ed]
+2025-11-01T11:37:17.773+09:00 DEBUG 45044 --- [task-api-test] [           main] o.m.s.t.SpringManagedTransaction         : JDBC Connection [HikariProxyConnection@1109003170 wrapping conn0: url=jdbc:h2:mem:testdb user=SA] will be managed by Spring
+2025-11-01T11:37:17.777+09:00 DEBUG 45044 --- [task-api-test] [           main] c.e.t.i.m.TaskMapper.findByCompleted     : ==>  Preparing: SELECT id, title, description, completed, created_at, updated_at FROM tasks WHERE completed = ? ORDER BY created_at DESC
+2025-11-01T11:37:17.799+09:00 DEBUG 45044 --- [task-api-test] [           main] c.e.t.i.m.TaskMapper.findByCompleted     : ==> Parameters: false(Boolean)
+2025-11-01T11:37:17.836+09:00 DEBUG 45044 --- [task-api-test] [           main] c.e.t.i.m.TaskMapper.findByCompleted     : <==      Total: 2
+2025-11-01T11:37:17.837+09:00 DEBUG 45044 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Releasing transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@1b2af5ed]
+2025-11-01T11:37:17.848+09:00 DEBUG 45044 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Transaction synchronization deregistering SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@1b2af5ed]
+2025-11-01T11:37:17.848+09:00 DEBUG 45044 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Transaction synchronization closing SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@1b2af5ed]
 ]]></system-out>
   </testcase>
-  <testcase name="testInsert_WithMaxLengthDescription" classname="com.example.taskapi.infrastructure.mapper.TaskMapperTest" time="0.02">
-    <system-out><![CDATA[2025-11-01T11:22:25.327+09:00 DEBUG 42600 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Creating a new SqlSession
-2025-11-01T11:22:25.329+09:00 DEBUG 42600 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Registering transaction synchronization for SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@5c25daad]
-2025-11-01T11:22:25.330+09:00 DEBUG 42600 --- [task-api-test] [           main] o.m.s.t.SpringManagedTransaction         : JDBC Connection [HikariProxyConnection@838733029 wrapping conn0: url=jdbc:h2:mem:testdb user=SA] will be managed by Spring
-2025-11-01T11:22:25.330+09:00 DEBUG 42600 --- [task-api-test] [           main] c.e.t.i.mapper.TaskMapper.insert         : ==>  Preparing: INSERT INTO tasks (title, description, completed, created_at, updated_at) VALUES (?, ?, ?, CURRENT_TIMESTAMP, CURRENT_TIMESTAMP)
-2025-11-01T11:22:25.331+09:00 DEBUG 42600 --- [task-api-test] [           main] c.e.t.i.mapper.TaskMapper.insert         : ==> Parameters: Test Task(String), bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb(String), false(Boolean)
-2025-11-01T11:22:25.331+09:00 DEBUG 42600 --- [task-api-test] [           main] c.e.t.i.mapper.TaskMapper.insert         : <==    Updates: 1
-2025-11-01T11:22:25.331+09:00 DEBUG 42600 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Releasing transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@5c25daad]
-2025-11-01T11:22:25.331+09:00 DEBUG 42600 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Fetched SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@5c25daad] from current transaction
-2025-11-01T11:22:25.331+09:00 DEBUG 42600 --- [task-api-test] [           main] c.e.t.i.mapper.TaskMapper.findById       : ==>  Preparing: SELECT id, title, description, completed, created_at, updated_at FROM tasks WHERE id = ?
-2025-11-01T11:22:25.336+09:00 DEBUG 42600 --- [task-api-test] [           main] c.e.t.i.mapper.TaskMapper.findById       : ==> Parameters: 100(Long)
-2025-11-01T11:22:25.336+09:00 DEBUG 42600 --- [task-api-test] [           main] c.e.t.i.mapper.TaskMapper.findById       : <==      Total: 1
-2025-11-01T11:22:25.336+09:00 DEBUG 42600 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Releasing transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@5c25daad]
-2025-11-01T11:22:25.340+09:00 DEBUG 42600 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Transaction synchronization deregistering SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@5c25daad]
-2025-11-01T11:22:25.340+09:00 DEBUG 42600 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Transaction synchronization closing SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@5c25daad]
+  <testcase name="testInsert_WithMaxLengthDescription" classname="com.example.taskapi.infrastructure.mapper.TaskMapperTest" time="0.039">
+    <system-out><![CDATA[2025-11-01T11:37:17.861+09:00 DEBUG 45044 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Creating a new SqlSession
+2025-11-01T11:37:17.862+09:00 DEBUG 45044 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Registering transaction synchronization for SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@7d69bb0e]
+2025-11-01T11:37:17.864+09:00 DEBUG 45044 --- [task-api-test] [           main] o.m.s.t.SpringManagedTransaction         : JDBC Connection [HikariProxyConnection@2129982128 wrapping conn0: url=jdbc:h2:mem:testdb user=SA] will be managed by Spring
+2025-11-01T11:37:17.864+09:00 DEBUG 45044 --- [task-api-test] [           main] c.e.t.i.mapper.TaskMapper.insert         : ==>  Preparing: INSERT INTO tasks (title, description, completed, created_at, updated_at) VALUES (?, ?, ?, CURRENT_TIMESTAMP, CURRENT_TIMESTAMP)
+2025-11-01T11:37:17.866+09:00 DEBUG 45044 --- [task-api-test] [           main] c.e.t.i.mapper.TaskMapper.insert         : ==> Parameters: Test Task(String), bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb(String), false(Boolean)
+2025-11-01T11:37:17.868+09:00 DEBUG 45044 --- [task-api-test] [           main] c.e.t.i.mapper.TaskMapper.insert         : <==    Updates: 1
+2025-11-01T11:37:17.870+09:00 DEBUG 45044 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Releasing transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@7d69bb0e]
+2025-11-01T11:37:17.870+09:00 DEBUG 45044 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Fetched SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@7d69bb0e] from current transaction
+2025-11-01T11:37:17.871+09:00 DEBUG 45044 --- [task-api-test] [           main] c.e.t.i.mapper.TaskMapper.findById       : ==>  Preparing: SELECT id, title, description, completed, created_at, updated_at FROM tasks WHERE id = ?
+2025-11-01T11:37:17.883+09:00 DEBUG 45044 --- [task-api-test] [           main] c.e.t.i.mapper.TaskMapper.findById       : ==> Parameters: 100(Long)
+2025-11-01T11:37:17.884+09:00 DEBUG 45044 --- [task-api-test] [           main] c.e.t.i.mapper.TaskMapper.findById       : <==      Total: 1
+2025-11-01T11:37:17.884+09:00 DEBUG 45044 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Releasing transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@7d69bb0e]
+2025-11-01T11:37:17.889+09:00 DEBUG 45044 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Transaction synchronization deregistering SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@7d69bb0e]
+2025-11-01T11:37:17.889+09:00 DEBUG 45044 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Transaction synchronization closing SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@7d69bb0e]
 ]]></system-out>
   </testcase>
-  <testcase name="testFindAll" classname="com.example.taskapi.infrastructure.mapper.TaskMapperTest" time="0.007">
-    <system-out><![CDATA[2025-11-01T11:22:25.348+09:00 DEBUG 42600 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Creating a new SqlSession
-2025-11-01T11:22:25.348+09:00 DEBUG 42600 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Registering transaction synchronization for SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@5f5a33ed]
-2025-11-01T11:22:25.348+09:00 DEBUG 42600 --- [task-api-test] [           main] o.m.s.t.SpringManagedTransaction         : JDBC Connection [HikariProxyConnection@1776512995 wrapping conn0: url=jdbc:h2:mem:testdb user=SA] will be managed by Spring
-2025-11-01T11:22:25.348+09:00 DEBUG 42600 --- [task-api-test] [           main] c.e.t.i.mapper.TaskMapper.findAll        : ==>  Preparing: SELECT id, title, description, completed, created_at, updated_at FROM tasks ORDER BY id
-2025-11-01T11:22:25.348+09:00 DEBUG 42600 --- [task-api-test] [           main] c.e.t.i.mapper.TaskMapper.findAll        : ==> Parameters: 
-2025-11-01T11:22:25.352+09:00 DEBUG 42600 --- [task-api-test] [           main] c.e.t.i.mapper.TaskMapper.findAll        : <==      Total: 4
-2025-11-01T11:22:25.352+09:00 DEBUG 42600 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Releasing transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@5f5a33ed]
-2025-11-01T11:22:25.352+09:00 DEBUG 42600 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Transaction synchronization deregistering SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@5f5a33ed]
-2025-11-01T11:22:25.352+09:00 DEBUG 42600 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Transaction synchronization closing SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@5f5a33ed]
+  <testcase name="testFindAll" classname="com.example.taskapi.infrastructure.mapper.TaskMapperTest" time="0.031">
+    <system-out><![CDATA[2025-11-01T11:37:17.911+09:00 DEBUG 45044 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Creating a new SqlSession
+2025-11-01T11:37:17.911+09:00 DEBUG 45044 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Registering transaction synchronization for SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@38ebee36]
+2025-11-01T11:37:17.912+09:00 DEBUG 45044 --- [task-api-test] [           main] o.m.s.t.SpringManagedTransaction         : JDBC Connection [HikariProxyConnection@1733104895 wrapping conn0: url=jdbc:h2:mem:testdb user=SA] will be managed by Spring
+2025-11-01T11:37:17.912+09:00 DEBUG 45044 --- [task-api-test] [           main] c.e.t.i.mapper.TaskMapper.findAll        : ==>  Preparing: SELECT id, title, description, completed, created_at, updated_at FROM tasks ORDER BY id
+2025-11-01T11:37:17.915+09:00 DEBUG 45044 --- [task-api-test] [           main] c.e.t.i.mapper.TaskMapper.findAll        : ==> Parameters: 
+2025-11-01T11:37:17.917+09:00 DEBUG 45044 --- [task-api-test] [           main] c.e.t.i.mapper.TaskMapper.findAll        : <==      Total: 4
+2025-11-01T11:37:17.917+09:00 DEBUG 45044 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Releasing transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@38ebee36]
+2025-11-01T11:37:17.923+09:00 DEBUG 45044 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Transaction synchronization deregistering SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@38ebee36]
+2025-11-01T11:37:17.923+09:00 DEBUG 45044 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Transaction synchronization closing SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@38ebee36]
 ]]></system-out>
   </testcase>
-  <testcase name="testFindByTitleContaining_CaseSensitive" classname="com.example.taskapi.infrastructure.mapper.TaskMapperTest" time="0.008">
-    <system-out><![CDATA[2025-11-01T11:22:25.360+09:00 DEBUG 42600 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Creating a new SqlSession
-2025-11-01T11:22:25.360+09:00 DEBUG 42600 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Registering transaction synchronization for SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@46188a89]
-2025-11-01T11:22:25.360+09:00 DEBUG 42600 --- [task-api-test] [           main] o.m.s.t.SpringManagedTransaction         : JDBC Connection [HikariProxyConnection@487277691 wrapping conn0: url=jdbc:h2:mem:testdb user=SA] will be managed by Spring
-2025-11-01T11:22:25.360+09:00 DEBUG 42600 --- [task-api-test] [           main] c.e.t.i.m.T.findByTitleContaining        : ==>  Preparing: SELECT id, title, description, completed, created_at, updated_at FROM tasks WHERE title LIKE CONCAT('%', ?, '%') ORDER BY created_at DESC
-2025-11-01T11:22:25.360+09:00 DEBUG 42600 --- [task-api-test] [           main] c.e.t.i.m.T.findByTitleContaining        : ==> Parameters: Task(String)
-2025-11-01T11:22:25.364+09:00 DEBUG 42600 --- [task-api-test] [           main] c.e.t.i.m.T.findByTitleContaining        : <==      Total: 3
-2025-11-01T11:22:25.364+09:00 DEBUG 42600 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Releasing transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@46188a89]
-2025-11-01T11:22:25.364+09:00 DEBUG 42600 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Transaction synchronization deregistering SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@46188a89]
-2025-11-01T11:22:25.364+09:00 DEBUG 42600 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Transaction synchronization closing SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@46188a89]
+  <testcase name="testFindByTitleContaining_CaseSensitive" classname="com.example.taskapi.infrastructure.mapper.TaskMapperTest" time="0.019">
+    <system-out><![CDATA[2025-11-01T11:37:17.934+09:00 DEBUG 45044 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Creating a new SqlSession
+2025-11-01T11:37:17.934+09:00 DEBUG 45044 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Registering transaction synchronization for SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@6bfe4dd1]
+2025-11-01T11:37:17.935+09:00 DEBUG 45044 --- [task-api-test] [           main] o.m.s.t.SpringManagedTransaction         : JDBC Connection [HikariProxyConnection@1541374613 wrapping conn0: url=jdbc:h2:mem:testdb user=SA] will be managed by Spring
+2025-11-01T11:37:17.935+09:00 DEBUG 45044 --- [task-api-test] [           main] c.e.t.i.m.T.findByTitleContaining        : ==>  Preparing: SELECT id, title, description, completed, created_at, updated_at FROM tasks WHERE title LIKE CONCAT('%', ?, '%') ORDER BY created_at DESC
+2025-11-01T11:37:17.937+09:00 DEBUG 45044 --- [task-api-test] [           main] c.e.t.i.m.T.findByTitleContaining        : ==> Parameters: Task(String)
+2025-11-01T11:37:17.939+09:00 DEBUG 45044 --- [task-api-test] [           main] c.e.t.i.m.T.findByTitleContaining        : <==      Total: 3
+2025-11-01T11:37:17.939+09:00 DEBUG 45044 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Releasing transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@6bfe4dd1]
+2025-11-01T11:37:17.944+09:00 DEBUG 45044 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Transaction synchronization deregistering SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@6bfe4dd1]
+2025-11-01T11:37:17.944+09:00 DEBUG 45044 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Transaction synchronization closing SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@6bfe4dd1]
 ]]></system-out>
   </testcase>
-  <testcase name="testInsert_WithMaxLengthTitle" classname="com.example.taskapi.infrastructure.mapper.TaskMapperTest" time="0.017">
-    <system-out><![CDATA[2025-11-01T11:22:25.373+09:00 DEBUG 42600 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Creating a new SqlSession
-2025-11-01T11:22:25.373+09:00 DEBUG 42600 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Registering transaction synchronization for SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@d180961]
-2025-11-01T11:22:25.373+09:00 DEBUG 42600 --- [task-api-test] [           main] o.m.s.t.SpringManagedTransaction         : JDBC Connection [HikariProxyConnection@228035257 wrapping conn0: url=jdbc:h2:mem:testdb user=SA] will be managed by Spring
-2025-11-01T11:22:25.373+09:00 DEBUG 42600 --- [task-api-test] [           main] c.e.t.i.mapper.TaskMapper.insert         : ==>  Preparing: INSERT INTO tasks (title, description, completed, created_at, updated_at) VALUES (?, ?, ?, CURRENT_TIMESTAMP, CURRENT_TIMESTAMP)
-2025-11-01T11:22:25.373+09:00 DEBUG 42600 --- [task-api-test] [           main] c.e.t.i.mapper.TaskMapper.insert         : ==> Parameters: aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa(String), Description(String), false(Boolean)
-2025-11-01T11:22:25.373+09:00 DEBUG 42600 --- [task-api-test] [           main] c.e.t.i.mapper.TaskMapper.insert         : <==    Updates: 1
-2025-11-01T11:22:25.373+09:00 DEBUG 42600 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Releasing transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@d180961]
-2025-11-01T11:22:25.373+09:00 DEBUG 42600 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Fetched SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@d180961] from current transaction
-2025-11-01T11:22:25.373+09:00 DEBUG 42600 --- [task-api-test] [           main] c.e.t.i.mapper.TaskMapper.findById       : ==>  Preparing: SELECT id, title, description, completed, created_at, updated_at FROM tasks WHERE id = ?
-2025-11-01T11:22:25.373+09:00 DEBUG 42600 --- [task-api-test] [           main] c.e.t.i.mapper.TaskMapper.findById       : ==> Parameters: 100(Long)
-2025-11-01T11:22:25.373+09:00 DEBUG 42600 --- [task-api-test] [           main] c.e.t.i.mapper.TaskMapper.findById       : <==      Total: 1
-2025-11-01T11:22:25.373+09:00 DEBUG 42600 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Releasing transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@d180961]
-2025-11-01T11:22:25.380+09:00 DEBUG 42600 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Transaction synchronization deregistering SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@d180961]
-2025-11-01T11:22:25.381+09:00 DEBUG 42600 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Transaction synchronization closing SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@d180961]
+  <testcase name="testInsert_WithMaxLengthTitle" classname="com.example.taskapi.infrastructure.mapper.TaskMapperTest" time="0.057">
+    <system-out><![CDATA[2025-11-01T11:37:17.987+09:00 DEBUG 45044 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Creating a new SqlSession
+2025-11-01T11:37:17.988+09:00 DEBUG 45044 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Registering transaction synchronization for SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@52ce11b5]
+2025-11-01T11:37:17.988+09:00 DEBUG 45044 --- [task-api-test] [           main] o.m.s.t.SpringManagedTransaction         : JDBC Connection [HikariProxyConnection@1389659715 wrapping conn0: url=jdbc:h2:mem:testdb user=SA] will be managed by Spring
+2025-11-01T11:37:17.989+09:00 DEBUG 45044 --- [task-api-test] [           main] c.e.t.i.mapper.TaskMapper.insert         : ==>  Preparing: INSERT INTO tasks (title, description, completed, created_at, updated_at) VALUES (?, ?, ?, CURRENT_TIMESTAMP, CURRENT_TIMESTAMP)
+2025-11-01T11:37:17.995+09:00 DEBUG 45044 --- [task-api-test] [           main] c.e.t.i.mapper.TaskMapper.insert         : ==> Parameters: aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa(String), Description(String), false(Boolean)
+2025-11-01T11:37:17.997+09:00 DEBUG 45044 --- [task-api-test] [           main] c.e.t.i.mapper.TaskMapper.insert         : <==    Updates: 1
+2025-11-01T11:37:17.998+09:00 DEBUG 45044 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Releasing transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@52ce11b5]
+2025-11-01T11:37:17.998+09:00 DEBUG 45044 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Fetched SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@52ce11b5] from current transaction
+2025-11-01T11:37:17.998+09:00 DEBUG 45044 --- [task-api-test] [           main] c.e.t.i.mapper.TaskMapper.findById       : ==>  Preparing: SELECT id, title, description, completed, created_at, updated_at FROM tasks WHERE id = ?
+2025-11-01T11:37:17.999+09:00 DEBUG 45044 --- [task-api-test] [           main] c.e.t.i.mapper.TaskMapper.findById       : ==> Parameters: 100(Long)
+2025-11-01T11:37:18.000+09:00 DEBUG 45044 --- [task-api-test] [           main] c.e.t.i.mapper.TaskMapper.findById       : <==      Total: 1
+2025-11-01T11:37:18.000+09:00 DEBUG 45044 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Releasing transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@52ce11b5]
+2025-11-01T11:37:18.002+09:00 DEBUG 45044 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Transaction synchronization deregistering SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@52ce11b5]
+2025-11-01T11:37:18.003+09:00 DEBUG 45044 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Transaction synchronization closing SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@52ce11b5]
 ]]></system-out>
   </testcase>
-  <testcase name="testFindById" classname="com.example.taskapi.infrastructure.mapper.TaskMapperTest" time="0.01">
-    <system-out><![CDATA[2025-11-01T11:22:25.385+09:00 DEBUG 42600 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Creating a new SqlSession
-2025-11-01T11:22:25.385+09:00 DEBUG 42600 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Registering transaction synchronization for SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@3cf06a01]
-2025-11-01T11:22:25.385+09:00 DEBUG 42600 --- [task-api-test] [           main] o.m.s.t.SpringManagedTransaction         : JDBC Connection [HikariProxyConnection@110044003 wrapping conn0: url=jdbc:h2:mem:testdb user=SA] will be managed by Spring
-2025-11-01T11:22:25.389+09:00 DEBUG 42600 --- [task-api-test] [           main] c.e.t.i.mapper.TaskMapper.findById       : ==>  Preparing: SELECT id, title, description, completed, created_at, updated_at FROM tasks WHERE id = ?
-2025-11-01T11:22:25.391+09:00 DEBUG 42600 --- [task-api-test] [           main] c.e.t.i.mapper.TaskMapper.findById       : ==> Parameters: 1(Long)
-2025-11-01T11:22:25.392+09:00 DEBUG 42600 --- [task-api-test] [           main] c.e.t.i.mapper.TaskMapper.findById       : <==      Total: 1
-2025-11-01T11:22:25.392+09:00 DEBUG 42600 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Releasing transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@3cf06a01]
-2025-11-01T11:22:25.393+09:00 DEBUG 42600 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Transaction synchronization deregistering SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@3cf06a01]
-2025-11-01T11:22:25.393+09:00 DEBUG 42600 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Transaction synchronization closing SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@3cf06a01]
+  <testcase name="testFindById" classname="com.example.taskapi.infrastructure.mapper.TaskMapperTest" time="0.021">
+    <system-out><![CDATA[2025-11-01T11:37:18.014+09:00 DEBUG 45044 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Creating a new SqlSession
+2025-11-01T11:37:18.014+09:00 DEBUG 45044 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Registering transaction synchronization for SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@269bf0ac]
+2025-11-01T11:37:18.015+09:00 DEBUG 45044 --- [task-api-test] [           main] o.m.s.t.SpringManagedTransaction         : JDBC Connection [HikariProxyConnection@1726487773 wrapping conn0: url=jdbc:h2:mem:testdb user=SA] will be managed by Spring
+2025-11-01T11:37:18.015+09:00 DEBUG 45044 --- [task-api-test] [           main] c.e.t.i.mapper.TaskMapper.findById       : ==>  Preparing: SELECT id, title, description, completed, created_at, updated_at FROM tasks WHERE id = ?
+2025-11-01T11:37:18.016+09:00 DEBUG 45044 --- [task-api-test] [           main] c.e.t.i.mapper.TaskMapper.findById       : ==> Parameters: 1(Long)
+2025-11-01T11:37:18.018+09:00 DEBUG 45044 --- [task-api-test] [           main] c.e.t.i.mapper.TaskMapper.findById       : <==      Total: 1
+2025-11-01T11:37:18.018+09:00 DEBUG 45044 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Releasing transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@269bf0ac]
+2025-11-01T11:37:18.024+09:00 DEBUG 45044 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Transaction synchronization deregistering SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@269bf0ac]
+2025-11-01T11:37:18.025+09:00 DEBUG 45044 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Transaction synchronization closing SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@269bf0ac]
 ]]></system-out>
   </testcase>
-  <testcase name="testFindByCompleted_True" classname="com.example.taskapi.infrastructure.mapper.TaskMapperTest" time="0.114">
-    <system-out><![CDATA[2025-11-01T11:22:25.491+09:00 DEBUG 42600 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Creating a new SqlSession
-2025-11-01T11:22:25.491+09:00 DEBUG 42600 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Registering transaction synchronization for SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@2f8f40cc]
-2025-11-01T11:22:25.491+09:00 DEBUG 42600 --- [task-api-test] [           main] o.m.s.t.SpringManagedTransaction         : JDBC Connection [HikariProxyConnection@1574138492 wrapping conn0: url=jdbc:h2:mem:testdb user=SA] will be managed by Spring
-2025-11-01T11:22:25.491+09:00 DEBUG 42600 --- [task-api-test] [           main] c.e.t.i.m.TaskMapper.findByCompleted     : ==>  Preparing: SELECT id, title, description, completed, created_at, updated_at FROM tasks WHERE completed = ? ORDER BY created_at DESC
-2025-11-01T11:22:25.491+09:00 DEBUG 42600 --- [task-api-test] [           main] c.e.t.i.m.TaskMapper.findByCompleted     : ==> Parameters: true(Boolean)
-2025-11-01T11:22:25.495+09:00 DEBUG 42600 --- [task-api-test] [           main] c.e.t.i.m.TaskMapper.findByCompleted     : <==      Total: 2
-2025-11-01T11:22:25.495+09:00 DEBUG 42600 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Releasing transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@2f8f40cc]
-2025-11-01T11:22:25.507+09:00 DEBUG 42600 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Transaction synchronization deregistering SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@2f8f40cc]
-2025-11-01T11:22:25.507+09:00 DEBUG 42600 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Transaction synchronization closing SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@2f8f40cc]
+  <testcase name="testFindByCompleted_True" classname="com.example.taskapi.infrastructure.mapper.TaskMapperTest" time="0.016">
+    <system-out><![CDATA[2025-11-01T11:37:18.039+09:00 DEBUG 45044 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Creating a new SqlSession
+2025-11-01T11:37:18.039+09:00 DEBUG 45044 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Registering transaction synchronization for SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@4aca6d5a]
+2025-11-01T11:37:18.040+09:00 DEBUG 45044 --- [task-api-test] [           main] o.m.s.t.SpringManagedTransaction         : JDBC Connection [HikariProxyConnection@170247763 wrapping conn0: url=jdbc:h2:mem:testdb user=SA] will be managed by Spring
+2025-11-01T11:37:18.040+09:00 DEBUG 45044 --- [task-api-test] [           main] c.e.t.i.m.TaskMapper.findByCompleted     : ==>  Preparing: SELECT id, title, description, completed, created_at, updated_at FROM tasks WHERE completed = ? ORDER BY created_at DESC
+2025-11-01T11:37:18.041+09:00 DEBUG 45044 --- [task-api-test] [           main] c.e.t.i.m.TaskMapper.findByCompleted     : ==> Parameters: true(Boolean)
+2025-11-01T11:37:18.042+09:00 DEBUG 45044 --- [task-api-test] [           main] c.e.t.i.m.TaskMapper.findByCompleted     : <==      Total: 2
+2025-11-01T11:37:18.042+09:00 DEBUG 45044 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Releasing transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@4aca6d5a]
+2025-11-01T11:37:18.044+09:00 DEBUG 45044 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Transaction synchronization deregistering SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@4aca6d5a]
+2025-11-01T11:37:18.044+09:00 DEBUG 45044 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Transaction synchronization closing SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@4aca6d5a]
 ]]></system-out>
   </testcase>
-  <testcase name="testFindByTitleContaining_NoMatch" classname="com.example.taskapi.infrastructure.mapper.TaskMapperTest" time="0.01">
-    <system-out><![CDATA[2025-11-01T11:22:25.514+09:00 DEBUG 42600 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Creating a new SqlSession
-2025-11-01T11:22:25.514+09:00 DEBUG 42600 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Registering transaction synchronization for SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@76e9eed8]
-2025-11-01T11:22:25.516+09:00 DEBUG 42600 --- [task-api-test] [           main] o.m.s.t.SpringManagedTransaction         : JDBC Connection [HikariProxyConnection@1195776473 wrapping conn0: url=jdbc:h2:mem:testdb user=SA] will be managed by Spring
-2025-11-01T11:22:25.516+09:00 DEBUG 42600 --- [task-api-test] [           main] c.e.t.i.m.T.findByTitleContaining        : ==>  Preparing: SELECT id, title, description, completed, created_at, updated_at FROM tasks WHERE title LIKE CONCAT('%', ?, '%') ORDER BY created_at DESC
-2025-11-01T11:22:25.516+09:00 DEBUG 42600 --- [task-api-test] [           main] c.e.t.i.m.T.findByTitleContaining        : ==> Parameters: NonExistent(String)
-2025-11-01T11:22:25.516+09:00 DEBUG 42600 --- [task-api-test] [           main] c.e.t.i.m.T.findByTitleContaining        : <==      Total: 0
-2025-11-01T11:22:25.518+09:00 DEBUG 42600 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Releasing transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@76e9eed8]
-2025-11-01T11:22:25.518+09:00 DEBUG 42600 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Transaction synchronization deregistering SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@76e9eed8]
-2025-11-01T11:22:25.518+09:00 DEBUG 42600 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Transaction synchronization closing SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@76e9eed8]
+  <testcase name="testFindByTitleContaining_NoMatch" classname="com.example.taskapi.infrastructure.mapper.TaskMapperTest" time="0.028">
+    <system-out><![CDATA[2025-11-01T11:37:18.069+09:00 DEBUG 45044 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Creating a new SqlSession
+2025-11-01T11:37:18.069+09:00 DEBUG 45044 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Registering transaction synchronization for SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@63db2cb2]
+2025-11-01T11:37:18.070+09:00 DEBUG 45044 --- [task-api-test] [           main] o.m.s.t.SpringManagedTransaction         : JDBC Connection [HikariProxyConnection@1512860263 wrapping conn0: url=jdbc:h2:mem:testdb user=SA] will be managed by Spring
+2025-11-01T11:37:18.070+09:00 DEBUG 45044 --- [task-api-test] [           main] c.e.t.i.m.T.findByTitleContaining        : ==>  Preparing: SELECT id, title, description, completed, created_at, updated_at FROM tasks WHERE title LIKE CONCAT('%', ?, '%') ORDER BY created_at DESC
+2025-11-01T11:37:18.071+09:00 DEBUG 45044 --- [task-api-test] [           main] c.e.t.i.m.T.findByTitleContaining        : ==> Parameters: NonExistent(String)
+2025-11-01T11:37:18.072+09:00 DEBUG 45044 --- [task-api-test] [           main] c.e.t.i.m.T.findByTitleContaining        : <==      Total: 0
+2025-11-01T11:37:18.072+09:00 DEBUG 45044 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Releasing transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@63db2cb2]
+2025-11-01T11:37:18.075+09:00 DEBUG 45044 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Transaction synchronization deregistering SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@63db2cb2]
+2025-11-01T11:37:18.075+09:00 DEBUG 45044 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Transaction synchronization closing SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@63db2cb2]
 ]]></system-out>
   </testcase>
-  <testcase name="testFindAllOrderByCreatedAt_DESC" classname="com.example.taskapi.infrastructure.mapper.TaskMapperTest" time="0.038">
-    <system-out><![CDATA[2025-11-01T11:22:25.527+09:00 DEBUG 42600 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Creating a new SqlSession
-2025-11-01T11:22:25.527+09:00 DEBUG 42600 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Registering transaction synchronization for SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@bb5f9d]
-2025-11-01T11:22:25.551+09:00 DEBUG 42600 --- [task-api-test] [           main] o.m.s.t.SpringManagedTransaction         : JDBC Connection [HikariProxyConnection@204534381 wrapping conn0: url=jdbc:h2:mem:testdb user=SA] will be managed by Spring
-2025-11-01T11:22:25.552+09:00 DEBUG 42600 --- [task-api-test] [           main] c.e.t.i.m.T.findAllOrderByCreatedAt      : ==>  Preparing: SELECT id, title, description, completed, created_at, updated_at FROM tasks ORDER BY created_at DESC
-2025-11-01T11:22:25.553+09:00 DEBUG 42600 --- [task-api-test] [           main] c.e.t.i.m.T.findAllOrderByCreatedAt      : ==> Parameters: 
-2025-11-01T11:22:25.553+09:00 DEBUG 42600 --- [task-api-test] [           main] c.e.t.i.m.T.findAllOrderByCreatedAt      : <==      Total: 4
-2025-11-01T11:22:25.553+09:00 DEBUG 42600 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Releasing transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@bb5f9d]
-2025-11-01T11:22:25.553+09:00 DEBUG 42600 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Transaction synchronization deregistering SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@bb5f9d]
-2025-11-01T11:22:25.557+09:00 DEBUG 42600 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Transaction synchronization closing SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@bb5f9d]
+  <testcase name="testFindAllOrderByCreatedAt_DESC" classname="com.example.taskapi.infrastructure.mapper.TaskMapperTest" time="0.059">
+    <system-out><![CDATA[2025-11-01T11:37:18.084+09:00 DEBUG 45044 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Creating a new SqlSession
+2025-11-01T11:37:18.084+09:00 DEBUG 45044 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Registering transaction synchronization for SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@16bb8ff5]
+2025-11-01T11:37:18.130+09:00 DEBUG 45044 --- [task-api-test] [           main] o.m.s.t.SpringManagedTransaction         : JDBC Connection [HikariProxyConnection@1398976612 wrapping conn0: url=jdbc:h2:mem:testdb user=SA] will be managed by Spring
+2025-11-01T11:37:18.131+09:00 DEBUG 45044 --- [task-api-test] [           main] c.e.t.i.m.T.findAllOrderByCreatedAt      : ==>  Preparing: SELECT id, title, description, completed, created_at, updated_at FROM tasks ORDER BY created_at DESC
+2025-11-01T11:37:18.131+09:00 DEBUG 45044 --- [task-api-test] [           main] c.e.t.i.m.T.findAllOrderByCreatedAt      : ==> Parameters: 
+2025-11-01T11:37:18.134+09:00 DEBUG 45044 --- [task-api-test] [           main] c.e.t.i.m.T.findAllOrderByCreatedAt      : <==      Total: 4
+2025-11-01T11:37:18.134+09:00 DEBUG 45044 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Releasing transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@16bb8ff5]
+2025-11-01T11:37:18.136+09:00 DEBUG 45044 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Transaction synchronization deregistering SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@16bb8ff5]
+2025-11-01T11:37:18.137+09:00 DEBUG 45044 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Transaction synchronization closing SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@16bb8ff5]
 ]]></system-out>
   </testcase>
-  <testcase name="testDeleteById" classname="com.example.taskapi.infrastructure.mapper.TaskMapperTest" time="0.003">
-    <system-out><![CDATA[2025-11-01T11:22:25.561+09:00 DEBUG 42600 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Creating a new SqlSession
-2025-11-01T11:22:25.561+09:00 DEBUG 42600 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Registering transaction synchronization for SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@2a984952]
-2025-11-01T11:22:25.561+09:00 DEBUG 42600 --- [task-api-test] [           main] o.m.s.t.SpringManagedTransaction         : JDBC Connection [HikariProxyConnection@498884733 wrapping conn0: url=jdbc:h2:mem:testdb user=SA] will be managed by Spring
-2025-11-01T11:22:25.561+09:00 DEBUG 42600 --- [task-api-test] [           main] c.e.t.i.mapper.TaskMapper.findById       : ==>  Preparing: SELECT id, title, description, completed, created_at, updated_at FROM tasks WHERE id = ?
-2025-11-01T11:22:25.561+09:00 DEBUG 42600 --- [task-api-test] [           main] c.e.t.i.mapper.TaskMapper.findById       : ==> Parameters: 1(Long)
-2025-11-01T11:22:25.561+09:00 DEBUG 42600 --- [task-api-test] [           main] c.e.t.i.mapper.TaskMapper.findById       : <==      Total: 1
-2025-11-01T11:22:25.561+09:00 DEBUG 42600 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Releasing transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@2a984952]
-2025-11-01T11:22:25.561+09:00 DEBUG 42600 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Fetched SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@2a984952] from current transaction
-2025-11-01T11:22:25.561+09:00 DEBUG 42600 --- [task-api-test] [           main] c.e.t.i.mapper.TaskMapper.deleteById     : ==>  Preparing: DELETE FROM tasks WHERE id = ?
-2025-11-01T11:22:25.561+09:00 DEBUG 42600 --- [task-api-test] [           main] c.e.t.i.mapper.TaskMapper.deleteById     : ==> Parameters: 1(Long)
-2025-11-01T11:22:25.561+09:00 DEBUG 42600 --- [task-api-test] [           main] c.e.t.i.mapper.TaskMapper.deleteById     : <==    Updates: 1
-2025-11-01T11:22:25.561+09:00 DEBUG 42600 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Releasing transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@2a984952]
-2025-11-01T11:22:25.561+09:00 DEBUG 42600 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Fetched SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@2a984952] from current transaction
-2025-11-01T11:22:25.561+09:00 DEBUG 42600 --- [task-api-test] [           main] c.e.t.i.mapper.TaskMapper.findById       : ==>  Preparing: SELECT id, title, description, completed, created_at, updated_at FROM tasks WHERE id = ?
-2025-11-01T11:22:25.561+09:00 DEBUG 42600 --- [task-api-test] [           main] c.e.t.i.mapper.TaskMapper.findById       : ==> Parameters: 1(Long)
-2025-11-01T11:22:25.561+09:00 DEBUG 42600 --- [task-api-test] [           main] c.e.t.i.mapper.TaskMapper.findById       : <==      Total: 0
-2025-11-01T11:22:25.561+09:00 DEBUG 42600 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Releasing transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@2a984952]
-2025-11-01T11:22:25.561+09:00 DEBUG 42600 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Transaction synchronization deregistering SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@2a984952]
-2025-11-01T11:22:25.561+09:00 DEBUG 42600 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Transaction synchronization closing SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@2a984952]
+  <testcase name="testDeleteById" classname="com.example.taskapi.infrastructure.mapper.TaskMapperTest" time="0.016">
+    <system-out><![CDATA[2025-11-01T11:37:18.146+09:00 DEBUG 45044 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Creating a new SqlSession
+2025-11-01T11:37:18.147+09:00 DEBUG 45044 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Registering transaction synchronization for SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@51843e3e]
+2025-11-01T11:37:18.147+09:00 DEBUG 45044 --- [task-api-test] [           main] o.m.s.t.SpringManagedTransaction         : JDBC Connection [HikariProxyConnection@181040998 wrapping conn0: url=jdbc:h2:mem:testdb user=SA] will be managed by Spring
+2025-11-01T11:37:18.147+09:00 DEBUG 45044 --- [task-api-test] [           main] c.e.t.i.mapper.TaskMapper.findById       : ==>  Preparing: SELECT id, title, description, completed, created_at, updated_at FROM tasks WHERE id = ?
+2025-11-01T11:37:18.147+09:00 DEBUG 45044 --- [task-api-test] [           main] c.e.t.i.mapper.TaskMapper.findById       : ==> Parameters: 1(Long)
+2025-11-01T11:37:18.149+09:00 DEBUG 45044 --- [task-api-test] [           main] c.e.t.i.mapper.TaskMapper.findById       : <==      Total: 1
+2025-11-01T11:37:18.150+09:00 DEBUG 45044 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Releasing transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@51843e3e]
+2025-11-01T11:37:18.150+09:00 DEBUG 45044 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Fetched SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@51843e3e] from current transaction
+2025-11-01T11:37:18.150+09:00 DEBUG 45044 --- [task-api-test] [           main] c.e.t.i.mapper.TaskMapper.deleteById     : ==>  Preparing: DELETE FROM tasks WHERE id = ?
+2025-11-01T11:37:18.151+09:00 DEBUG 45044 --- [task-api-test] [           main] c.e.t.i.mapper.TaskMapper.deleteById     : ==> Parameters: 1(Long)
+2025-11-01T11:37:18.152+09:00 DEBUG 45044 --- [task-api-test] [           main] c.e.t.i.mapper.TaskMapper.deleteById     : <==    Updates: 1
+2025-11-01T11:37:18.152+09:00 DEBUG 45044 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Releasing transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@51843e3e]
+2025-11-01T11:37:18.152+09:00 DEBUG 45044 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Fetched SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@51843e3e] from current transaction
+2025-11-01T11:37:18.152+09:00 DEBUG 45044 --- [task-api-test] [           main] c.e.t.i.mapper.TaskMapper.findById       : ==>  Preparing: SELECT id, title, description, completed, created_at, updated_at FROM tasks WHERE id = ?
+2025-11-01T11:37:18.152+09:00 DEBUG 45044 --- [task-api-test] [           main] c.e.t.i.mapper.TaskMapper.findById       : ==> Parameters: 1(Long)
+2025-11-01T11:37:18.153+09:00 DEBUG 45044 --- [task-api-test] [           main] c.e.t.i.mapper.TaskMapper.findById       : <==      Total: 0
+2025-11-01T11:37:18.153+09:00 DEBUG 45044 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Releasing transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@51843e3e]
+2025-11-01T11:37:18.154+09:00 DEBUG 45044 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Transaction synchronization deregistering SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@51843e3e]
+2025-11-01T11:37:18.155+09:00 DEBUG 45044 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Transaction synchronization closing SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@51843e3e]
 ]]></system-out>
   </testcase>
-  <testcase name="testFindAllOrderByCreatedAt_DefaultASC" classname="com.example.taskapi.infrastructure.mapper.TaskMapperTest" time="0.011">
-    <system-out><![CDATA[2025-11-01T11:22:25.580+09:00 DEBUG 42600 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Creating a new SqlSession
-2025-11-01T11:22:25.580+09:00 DEBUG 42600 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Registering transaction synchronization for SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@62b42406]
-2025-11-01T11:22:25.581+09:00 DEBUG 42600 --- [task-api-test] [           main] o.m.s.t.SpringManagedTransaction         : JDBC Connection [HikariProxyConnection@1056204617 wrapping conn0: url=jdbc:h2:mem:testdb user=SA] will be managed by Spring
-2025-11-01T11:22:25.581+09:00 DEBUG 42600 --- [task-api-test] [           main] c.e.t.i.m.T.findAllOrderByCreatedAt      : ==>  Preparing: SELECT id, title, description, completed, created_at, updated_at FROM tasks ORDER BY created_at ASC
-2025-11-01T11:22:25.581+09:00 DEBUG 42600 --- [task-api-test] [           main] c.e.t.i.m.T.findAllOrderByCreatedAt      : ==> Parameters: 
-2025-11-01T11:22:25.581+09:00 DEBUG 42600 --- [task-api-test] [           main] c.e.t.i.m.T.findAllOrderByCreatedAt      : <==      Total: 4
-2025-11-01T11:22:25.581+09:00 DEBUG 42600 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Releasing transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@62b42406]
-2025-11-01T11:22:25.583+09:00 DEBUG 42600 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Transaction synchronization deregistering SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@62b42406]
-2025-11-01T11:22:25.583+09:00 DEBUG 42600 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Transaction synchronization closing SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@62b42406]
+  <testcase name="testFindAllOrderByCreatedAt_DefaultASC" classname="com.example.taskapi.infrastructure.mapper.TaskMapperTest" time="0.014">
+    <system-out><![CDATA[2025-11-01T11:37:18.167+09:00 DEBUG 45044 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Creating a new SqlSession
+2025-11-01T11:37:18.167+09:00 DEBUG 45044 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Registering transaction synchronization for SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@2090ae74]
+2025-11-01T11:37:18.168+09:00 DEBUG 45044 --- [task-api-test] [           main] o.m.s.t.SpringManagedTransaction         : JDBC Connection [HikariProxyConnection@1948547436 wrapping conn0: url=jdbc:h2:mem:testdb user=SA] will be managed by Spring
+2025-11-01T11:37:18.168+09:00 DEBUG 45044 --- [task-api-test] [           main] c.e.t.i.m.T.findAllOrderByCreatedAt      : ==>  Preparing: SELECT id, title, description, completed, created_at, updated_at FROM tasks ORDER BY created_at ASC
+2025-11-01T11:37:18.168+09:00 DEBUG 45044 --- [task-api-test] [           main] c.e.t.i.m.T.findAllOrderByCreatedAt      : ==> Parameters: 
+2025-11-01T11:37:18.170+09:00 DEBUG 45044 --- [task-api-test] [           main] c.e.t.i.m.T.findAllOrderByCreatedAt      : <==      Total: 4
+2025-11-01T11:37:18.170+09:00 DEBUG 45044 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Releasing transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@2090ae74]
+2025-11-01T11:37:18.172+09:00 DEBUG 45044 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Transaction synchronization deregistering SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@2090ae74]
+2025-11-01T11:37:18.173+09:00 DEBUG 45044 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Transaction synchronization closing SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@2090ae74]
 ]]></system-out>
   </testcase>
-  <testcase name="testInsert_WithNullDescription" classname="com.example.taskapi.infrastructure.mapper.TaskMapperTest" time="0.012">
-    <system-out><![CDATA[2025-11-01T11:22:25.591+09:00 DEBUG 42600 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Creating a new SqlSession
-2025-11-01T11:22:25.591+09:00 DEBUG 42600 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Registering transaction synchronization for SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@362cf66]
-2025-11-01T11:22:25.591+09:00 DEBUG 42600 --- [task-api-test] [           main] o.m.s.t.SpringManagedTransaction         : JDBC Connection [HikariProxyConnection@1708804701 wrapping conn0: url=jdbc:h2:mem:testdb user=SA] will be managed by Spring
-2025-11-01T11:22:25.591+09:00 DEBUG 42600 --- [task-api-test] [           main] c.e.t.i.mapper.TaskMapper.insert         : ==>  Preparing: INSERT INTO tasks (title, description, completed, created_at, updated_at) VALUES (?, ?, ?, CURRENT_TIMESTAMP, CURRENT_TIMESTAMP)
-2025-11-01T11:22:25.591+09:00 DEBUG 42600 --- [task-api-test] [           main] c.e.t.i.mapper.TaskMapper.insert         : ==> Parameters: Task without description(String), null, false(Boolean)
-2025-11-01T11:22:25.595+09:00 DEBUG 42600 --- [task-api-test] [           main] c.e.t.i.mapper.TaskMapper.insert         : <==    Updates: 1
-2025-11-01T11:22:25.595+09:00 DEBUG 42600 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Releasing transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@362cf66]
-2025-11-01T11:22:25.595+09:00 DEBUG 42600 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Fetched SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@362cf66] from current transaction
-2025-11-01T11:22:25.595+09:00 DEBUG 42600 --- [task-api-test] [           main] c.e.t.i.mapper.TaskMapper.findById       : ==>  Preparing: SELECT id, title, description, completed, created_at, updated_at FROM tasks WHERE id = ?
-2025-11-01T11:22:25.595+09:00 DEBUG 42600 --- [task-api-test] [           main] c.e.t.i.mapper.TaskMapper.findById       : ==> Parameters: 100(Long)
-2025-11-01T11:22:25.595+09:00 DEBUG 42600 --- [task-api-test] [           main] c.e.t.i.mapper.TaskMapper.findById       : <==      Total: 1
-2025-11-01T11:22:25.595+09:00 DEBUG 42600 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Releasing transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@362cf66]
-2025-11-01T11:22:25.595+09:00 DEBUG 42600 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Transaction synchronization deregistering SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@362cf66]
-2025-11-01T11:22:25.595+09:00 DEBUG 42600 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Transaction synchronization closing SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@362cf66]
+  <testcase name="testInsert_WithNullDescription" classname="com.example.taskapi.infrastructure.mapper.TaskMapperTest" time="0.015">
+    <system-out><![CDATA[2025-11-01T11:37:18.182+09:00 DEBUG 45044 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Creating a new SqlSession
+2025-11-01T11:37:18.183+09:00 DEBUG 45044 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Registering transaction synchronization for SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@84ab902]
+2025-11-01T11:37:18.184+09:00 DEBUG 45044 --- [task-api-test] [           main] o.m.s.t.SpringManagedTransaction         : JDBC Connection [HikariProxyConnection@664008780 wrapping conn0: url=jdbc:h2:mem:testdb user=SA] will be managed by Spring
+2025-11-01T11:37:18.184+09:00 DEBUG 45044 --- [task-api-test] [           main] c.e.t.i.mapper.TaskMapper.insert         : ==>  Preparing: INSERT INTO tasks (title, description, completed, created_at, updated_at) VALUES (?, ?, ?, CURRENT_TIMESTAMP, CURRENT_TIMESTAMP)
+2025-11-01T11:37:18.186+09:00 DEBUG 45044 --- [task-api-test] [           main] c.e.t.i.mapper.TaskMapper.insert         : ==> Parameters: Task without description(String), null, false(Boolean)
+2025-11-01T11:37:18.187+09:00 DEBUG 45044 --- [task-api-test] [           main] c.e.t.i.mapper.TaskMapper.insert         : <==    Updates: 1
+2025-11-01T11:37:18.187+09:00 DEBUG 45044 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Releasing transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@84ab902]
+2025-11-01T11:37:18.187+09:00 DEBUG 45044 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Fetched SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@84ab902] from current transaction
+2025-11-01T11:37:18.188+09:00 DEBUG 45044 --- [task-api-test] [           main] c.e.t.i.mapper.TaskMapper.findById       : ==>  Preparing: SELECT id, title, description, completed, created_at, updated_at FROM tasks WHERE id = ?
+2025-11-01T11:37:18.188+09:00 DEBUG 45044 --- [task-api-test] [           main] c.e.t.i.mapper.TaskMapper.findById       : ==> Parameters: 100(Long)
+2025-11-01T11:37:18.189+09:00 DEBUG 45044 --- [task-api-test] [           main] c.e.t.i.mapper.TaskMapper.findById       : <==      Total: 1
+2025-11-01T11:37:18.190+09:00 DEBUG 45044 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Releasing transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@84ab902]
+2025-11-01T11:37:18.191+09:00 DEBUG 45044 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Transaction synchronization deregistering SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@84ab902]
+2025-11-01T11:37:18.191+09:00 DEBUG 45044 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Transaction synchronization closing SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@84ab902]
 ]]></system-out>
   </testcase>
-  <testcase name="testFindByTitleContaining" classname="com.example.taskapi.infrastructure.mapper.TaskMapperTest" time="0.012">
-    <system-out><![CDATA[2025-11-01T11:22:25.606+09:00 DEBUG 42600 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Creating a new SqlSession
-2025-11-01T11:22:25.607+09:00 DEBUG 42600 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Registering transaction synchronization for SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@2fafa7b5]
-2025-11-01T11:22:25.607+09:00 DEBUG 42600 --- [task-api-test] [           main] o.m.s.t.SpringManagedTransaction         : JDBC Connection [HikariProxyConnection@1663786105 wrapping conn0: url=jdbc:h2:mem:testdb user=SA] will be managed by Spring
-2025-11-01T11:22:25.607+09:00 DEBUG 42600 --- [task-api-test] [           main] c.e.t.i.m.T.findByTitleContaining        : ==>  Preparing: SELECT id, title, description, completed, created_at, updated_at FROM tasks WHERE title LIKE CONCAT('%', ?, '%') ORDER BY created_at DESC
-2025-11-01T11:22:25.607+09:00 DEBUG 42600 --- [task-api-test] [           main] c.e.t.i.m.T.findByTitleContaining        : ==> Parameters: Find(String)
-2025-11-01T11:22:25.607+09:00 DEBUG 42600 --- [task-api-test] [           main] c.e.t.i.m.T.findByTitleContaining        : <==      Total: 1
-2025-11-01T11:22:25.607+09:00 DEBUG 42600 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Releasing transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@2fafa7b5]
-2025-11-01T11:22:25.607+09:00 DEBUG 42600 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Transaction synchronization deregistering SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@2fafa7b5]
-2025-11-01T11:22:25.607+09:00 DEBUG 42600 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Transaction synchronization closing SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@2fafa7b5]
+  <testcase name="testFindByTitleContaining" classname="com.example.taskapi.infrastructure.mapper.TaskMapperTest" time="0.014">
+    <system-out><![CDATA[2025-11-01T11:37:18.202+09:00 DEBUG 45044 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Creating a new SqlSession
+2025-11-01T11:37:18.202+09:00 DEBUG 45044 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Registering transaction synchronization for SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@256a4746]
+2025-11-01T11:37:18.202+09:00 DEBUG 45044 --- [task-api-test] [           main] o.m.s.t.SpringManagedTransaction         : JDBC Connection [HikariProxyConnection@19142847 wrapping conn0: url=jdbc:h2:mem:testdb user=SA] will be managed by Spring
+2025-11-01T11:37:18.203+09:00 DEBUG 45044 --- [task-api-test] [           main] c.e.t.i.m.T.findByTitleContaining        : ==>  Preparing: SELECT id, title, description, completed, created_at, updated_at FROM tasks WHERE title LIKE CONCAT('%', ?, '%') ORDER BY created_at DESC
+2025-11-01T11:37:18.203+09:00 DEBUG 45044 --- [task-api-test] [           main] c.e.t.i.m.T.findByTitleContaining        : ==> Parameters: Find(String)
+2025-11-01T11:37:18.204+09:00 DEBUG 45044 --- [task-api-test] [           main] c.e.t.i.m.T.findByTitleContaining        : <==      Total: 1
+2025-11-01T11:37:18.204+09:00 DEBUG 45044 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Releasing transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@256a4746]
+2025-11-01T11:37:18.206+09:00 DEBUG 45044 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Transaction synchronization deregistering SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@256a4746]
+2025-11-01T11:37:18.206+09:00 DEBUG 45044 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Transaction synchronization closing SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@256a4746]
 ]]></system-out>
   </testcase>
-  <testcase name="testInsert" classname="com.example.taskapi.infrastructure.mapper.TaskMapperTest" time="0.016">
-    <system-out><![CDATA[2025-11-01T11:22:25.617+09:00 DEBUG 42600 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Creating a new SqlSession
-2025-11-01T11:22:25.617+09:00 DEBUG 42600 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Registering transaction synchronization for SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@6a552721]
-2025-11-01T11:22:25.617+09:00 DEBUG 42600 --- [task-api-test] [           main] o.m.s.t.SpringManagedTransaction         : JDBC Connection [HikariProxyConnection@618403084 wrapping conn0: url=jdbc:h2:mem:testdb user=SA] will be managed by Spring
-2025-11-01T11:22:25.617+09:00 DEBUG 42600 --- [task-api-test] [           main] c.e.t.i.mapper.TaskMapper.insert         : ==>  Preparing: INSERT INTO tasks (title, description, completed, created_at, updated_at) VALUES (?, ?, ?, CURRENT_TIMESTAMP, CURRENT_TIMESTAMP)
-2025-11-01T11:22:25.617+09:00 DEBUG 42600 --- [task-api-test] [           main] c.e.t.i.mapper.TaskMapper.insert         : ==> Parameters: New Task(String), New Description(String), false(Boolean)
-2025-11-01T11:22:25.617+09:00 DEBUG 42600 --- [task-api-test] [           main] c.e.t.i.mapper.TaskMapper.insert         : <==    Updates: 1
-2025-11-01T11:22:25.619+09:00 DEBUG 42600 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Releasing transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@6a552721]
-2025-11-01T11:22:25.623+09:00 DEBUG 42600 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Fetched SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@6a552721] from current transaction
-2025-11-01T11:22:25.624+09:00 DEBUG 42600 --- [task-api-test] [           main] c.e.t.i.mapper.TaskMapper.findById       : ==>  Preparing: SELECT id, title, description, completed, created_at, updated_at FROM tasks WHERE id = ?
-2025-11-01T11:22:25.624+09:00 DEBUG 42600 --- [task-api-test] [           main] c.e.t.i.mapper.TaskMapper.findById       : ==> Parameters: 100(Long)
-2025-11-01T11:22:25.624+09:00 DEBUG 42600 --- [task-api-test] [           main] c.e.t.i.mapper.TaskMapper.findById       : <==      Total: 1
-2025-11-01T11:22:25.624+09:00 DEBUG 42600 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Releasing transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@6a552721]
-2025-11-01T11:22:25.626+09:00 DEBUG 42600 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Transaction synchronization deregistering SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@6a552721]
-2025-11-01T11:22:25.629+09:00 DEBUG 42600 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Transaction synchronization closing SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@6a552721]
+  <testcase name="testInsert" classname="com.example.taskapi.infrastructure.mapper.TaskMapperTest" time="0.014">
+    <system-out><![CDATA[2025-11-01T11:37:18.215+09:00 DEBUG 45044 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Creating a new SqlSession
+2025-11-01T11:37:18.215+09:00 DEBUG 45044 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Registering transaction synchronization for SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@cfef34]
+2025-11-01T11:37:18.215+09:00 DEBUG 45044 --- [task-api-test] [           main] o.m.s.t.SpringManagedTransaction         : JDBC Connection [HikariProxyConnection@1280048978 wrapping conn0: url=jdbc:h2:mem:testdb user=SA] will be managed by Spring
+2025-11-01T11:37:18.215+09:00 DEBUG 45044 --- [task-api-test] [           main] c.e.t.i.mapper.TaskMapper.insert         : ==>  Preparing: INSERT INTO tasks (title, description, completed, created_at, updated_at) VALUES (?, ?, ?, CURRENT_TIMESTAMP, CURRENT_TIMESTAMP)
+2025-11-01T11:37:18.216+09:00 DEBUG 45044 --- [task-api-test] [           main] c.e.t.i.mapper.TaskMapper.insert         : ==> Parameters: New Task(String), New Description(String), false(Boolean)
+2025-11-01T11:37:18.216+09:00 DEBUG 45044 --- [task-api-test] [           main] c.e.t.i.mapper.TaskMapper.insert         : <==    Updates: 1
+2025-11-01T11:37:18.217+09:00 DEBUG 45044 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Releasing transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@cfef34]
+2025-11-01T11:37:18.219+09:00 DEBUG 45044 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Fetched SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@cfef34] from current transaction
+2025-11-01T11:37:18.219+09:00 DEBUG 45044 --- [task-api-test] [           main] c.e.t.i.mapper.TaskMapper.findById       : ==>  Preparing: SELECT id, title, description, completed, created_at, updated_at FROM tasks WHERE id = ?
+2025-11-01T11:37:18.219+09:00 DEBUG 45044 --- [task-api-test] [           main] c.e.t.i.mapper.TaskMapper.findById       : ==> Parameters: 100(Long)
+2025-11-01T11:37:18.220+09:00 DEBUG 45044 --- [task-api-test] [           main] c.e.t.i.mapper.TaskMapper.findById       : <==      Total: 1
+2025-11-01T11:37:18.220+09:00 DEBUG 45044 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Releasing transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@cfef34]
+2025-11-01T11:37:18.223+09:00 DEBUG 45044 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Transaction synchronization deregistering SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@cfef34]
+2025-11-01T11:37:18.223+09:00 DEBUG 45044 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Transaction synchronization closing SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@cfef34]
 ]]></system-out>
   </testcase>
-  <testcase name="testFindById_NotFound" classname="com.example.taskapi.infrastructure.mapper.TaskMapperTest" time="0.007">
-    <system-out><![CDATA[2025-11-01T11:22:25.633+09:00 DEBUG 42600 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Creating a new SqlSession
-2025-11-01T11:22:25.633+09:00 DEBUG 42600 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Registering transaction synchronization for SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@60e67c06]
-2025-11-01T11:22:25.633+09:00 DEBUG 42600 --- [task-api-test] [           main] o.m.s.t.SpringManagedTransaction         : JDBC Connection [HikariProxyConnection@1091523506 wrapping conn0: url=jdbc:h2:mem:testdb user=SA] will be managed by Spring
-2025-11-01T11:22:25.633+09:00 DEBUG 42600 --- [task-api-test] [           main] c.e.t.i.mapper.TaskMapper.findById       : ==>  Preparing: SELECT id, title, description, completed, created_at, updated_at FROM tasks WHERE id = ?
-2025-11-01T11:22:25.633+09:00 DEBUG 42600 --- [task-api-test] [           main] c.e.t.i.mapper.TaskMapper.findById       : ==> Parameters: 999(Long)
-2025-11-01T11:22:25.633+09:00 DEBUG 42600 --- [task-api-test] [           main] c.e.t.i.mapper.TaskMapper.findById       : <==      Total: 0
-2025-11-01T11:22:25.633+09:00 DEBUG 42600 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Releasing transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@60e67c06]
-2025-11-01T11:22:25.637+09:00 DEBUG 42600 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Transaction synchronization deregistering SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@60e67c06]
-2025-11-01T11:22:25.637+09:00 DEBUG 42600 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Transaction synchronization closing SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@60e67c06]
+  <testcase name="testFindById_NotFound" classname="com.example.taskapi.infrastructure.mapper.TaskMapperTest" time="0.01">
+    <system-out><![CDATA[2025-11-01T11:37:18.232+09:00 DEBUG 45044 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Creating a new SqlSession
+2025-11-01T11:37:18.233+09:00 DEBUG 45044 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Registering transaction synchronization for SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@7330574d]
+2025-11-01T11:37:18.233+09:00 DEBUG 45044 --- [task-api-test] [           main] o.m.s.t.SpringManagedTransaction         : JDBC Connection [HikariProxyConnection@878796532 wrapping conn0: url=jdbc:h2:mem:testdb user=SA] will be managed by Spring
+2025-11-01T11:37:18.233+09:00 DEBUG 45044 --- [task-api-test] [           main] c.e.t.i.mapper.TaskMapper.findById       : ==>  Preparing: SELECT id, title, description, completed, created_at, updated_at FROM tasks WHERE id = ?
+2025-11-01T11:37:18.234+09:00 DEBUG 45044 --- [task-api-test] [           main] c.e.t.i.mapper.TaskMapper.findById       : ==> Parameters: 999(Long)
+2025-11-01T11:37:18.234+09:00 DEBUG 45044 --- [task-api-test] [           main] c.e.t.i.mapper.TaskMapper.findById       : <==      Total: 0
+2025-11-01T11:37:18.234+09:00 DEBUG 45044 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Releasing transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@7330574d]
+2025-11-01T11:37:18.236+09:00 DEBUG 45044 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Transaction synchronization deregistering SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@7330574d]
+2025-11-01T11:37:18.236+09:00 DEBUG 45044 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Transaction synchronization closing SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@7330574d]
 ]]></system-out>
   </testcase>
   <testcase name="testUpdate" classname="com.example.taskapi.infrastructure.mapper.TaskMapperTest" time="0.018">
-    <system-out><![CDATA[2025-11-01T11:22:25.645+09:00 DEBUG 42600 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Creating a new SqlSession
-2025-11-01T11:22:25.645+09:00 DEBUG 42600 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Registering transaction synchronization for SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@265287ec]
-2025-11-01T11:22:25.645+09:00 DEBUG 42600 --- [task-api-test] [           main] o.m.s.t.SpringManagedTransaction         : JDBC Connection [HikariProxyConnection@1913714009 wrapping conn0: url=jdbc:h2:mem:testdb user=SA] will be managed by Spring
-2025-11-01T11:22:25.645+09:00 DEBUG 42600 --- [task-api-test] [           main] c.e.t.i.mapper.TaskMapper.findById       : ==>  Preparing: SELECT id, title, description, completed, created_at, updated_at FROM tasks WHERE id = ?
-2025-11-01T11:22:25.645+09:00 DEBUG 42600 --- [task-api-test] [           main] c.e.t.i.mapper.TaskMapper.findById       : ==> Parameters: 1(Long)
-2025-11-01T11:22:25.645+09:00 DEBUG 42600 --- [task-api-test] [           main] c.e.t.i.mapper.TaskMapper.findById       : <==      Total: 1
-2025-11-01T11:22:25.645+09:00 DEBUG 42600 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Releasing transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@265287ec]
-2025-11-01T11:22:25.645+09:00 DEBUG 42600 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Fetched SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@265287ec] from current transaction
-2025-11-01T11:22:25.645+09:00 DEBUG 42600 --- [task-api-test] [           main] c.e.t.i.mapper.TaskMapper.update         : ==>  Preparing: UPDATE tasks SET title = ?, description = ?, completed = ?, updated_at = CURRENT_TIMESTAMP WHERE id = ?
-2025-11-01T11:22:25.652+09:00 DEBUG 42600 --- [task-api-test] [           main] c.e.t.i.mapper.TaskMapper.update         : ==> Parameters: Updated Task(String), Updated Description(String), true(Boolean), 1(Long)
-2025-11-01T11:22:25.654+09:00 DEBUG 42600 --- [task-api-test] [           main] c.e.t.i.mapper.TaskMapper.update         : <==    Updates: 1
-2025-11-01T11:22:25.654+09:00 DEBUG 42600 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Releasing transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@265287ec]
-2025-11-01T11:22:25.654+09:00 DEBUG 42600 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Fetched SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@265287ec] from current transaction
-2025-11-01T11:22:25.654+09:00 DEBUG 42600 --- [task-api-test] [           main] c.e.t.i.mapper.TaskMapper.findById       : ==>  Preparing: SELECT id, title, description, completed, created_at, updated_at FROM tasks WHERE id = ?
-2025-11-01T11:22:25.654+09:00 DEBUG 42600 --- [task-api-test] [           main] c.e.t.i.mapper.TaskMapper.findById       : ==> Parameters: 1(Long)
-2025-11-01T11:22:25.654+09:00 DEBUG 42600 --- [task-api-test] [           main] c.e.t.i.mapper.TaskMapper.findById       : <==      Total: 1
-2025-11-01T11:22:25.654+09:00 DEBUG 42600 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Releasing transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@265287ec]
-2025-11-01T11:22:25.657+09:00 DEBUG 42600 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Transaction synchronization deregistering SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@265287ec]
-2025-11-01T11:22:25.657+09:00 DEBUG 42600 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Transaction synchronization closing SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@265287ec]
+    <system-out><![CDATA[2025-11-01T11:37:18.245+09:00 DEBUG 45044 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Creating a new SqlSession
+2025-11-01T11:37:18.245+09:00 DEBUG 45044 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Registering transaction synchronization for SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@26b6c4de]
+2025-11-01T11:37:18.246+09:00 DEBUG 45044 --- [task-api-test] [           main] o.m.s.t.SpringManagedTransaction         : JDBC Connection [HikariProxyConnection@718555096 wrapping conn0: url=jdbc:h2:mem:testdb user=SA] will be managed by Spring
+2025-11-01T11:37:18.246+09:00 DEBUG 45044 --- [task-api-test] [           main] c.e.t.i.mapper.TaskMapper.findById       : ==>  Preparing: SELECT id, title, description, completed, created_at, updated_at FROM tasks WHERE id = ?
+2025-11-01T11:37:18.246+09:00 DEBUG 45044 --- [task-api-test] [           main] c.e.t.i.mapper.TaskMapper.findById       : ==> Parameters: 1(Long)
+2025-11-01T11:37:18.247+09:00 DEBUG 45044 --- [task-api-test] [           main] c.e.t.i.mapper.TaskMapper.findById       : <==      Total: 1
+2025-11-01T11:37:18.247+09:00 DEBUG 45044 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Releasing transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@26b6c4de]
+2025-11-01T11:37:18.247+09:00 DEBUG 45044 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Fetched SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@26b6c4de] from current transaction
+2025-11-01T11:37:18.247+09:00 DEBUG 45044 --- [task-api-test] [           main] c.e.t.i.mapper.TaskMapper.update         : ==>  Preparing: UPDATE tasks SET title = ?, description = ?, completed = ?, updated_at = CURRENT_TIMESTAMP WHERE id = ?
+2025-11-01T11:37:18.252+09:00 DEBUG 45044 --- [task-api-test] [           main] c.e.t.i.mapper.TaskMapper.update         : ==> Parameters: Updated Task(String), Updated Description(String), true(Boolean), 1(Long)
+2025-11-01T11:37:18.252+09:00 DEBUG 45044 --- [task-api-test] [           main] c.e.t.i.mapper.TaskMapper.update         : <==    Updates: 1
+2025-11-01T11:37:18.252+09:00 DEBUG 45044 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Releasing transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@26b6c4de]
+2025-11-01T11:37:18.252+09:00 DEBUG 45044 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Fetched SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@26b6c4de] from current transaction
+2025-11-01T11:37:18.254+09:00 DEBUG 45044 --- [task-api-test] [           main] c.e.t.i.mapper.TaskMapper.findById       : ==>  Preparing: SELECT id, title, description, completed, created_at, updated_at FROM tasks WHERE id = ?
+2025-11-01T11:37:18.254+09:00 DEBUG 45044 --- [task-api-test] [           main] c.e.t.i.mapper.TaskMapper.findById       : ==> Parameters: 1(Long)
+2025-11-01T11:37:18.254+09:00 DEBUG 45044 --- [task-api-test] [           main] c.e.t.i.mapper.TaskMapper.findById       : <==      Total: 1
+2025-11-01T11:37:18.254+09:00 DEBUG 45044 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Releasing transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@26b6c4de]
+2025-11-01T11:37:18.256+09:00 DEBUG 45044 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Transaction synchronization deregistering SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@26b6c4de]
+2025-11-01T11:37:18.256+09:00 DEBUG 45044 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Transaction synchronization closing SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@26b6c4de]
 ]]></system-out>
   </testcase>
-  <testcase name="testFindAllOrderByCreatedAt_ASC" classname="com.example.taskapi.infrastructure.mapper.TaskMapperTest" time="0.013">
-    <system-out><![CDATA[2025-11-01T11:22:25.665+09:00 DEBUG 42600 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Creating a new SqlSession
-2025-11-01T11:22:25.665+09:00 DEBUG 42600 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Registering transaction synchronization for SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@1a3c4b3e]
-2025-11-01T11:22:25.667+09:00 DEBUG 42600 --- [task-api-test] [           main] o.m.s.t.SpringManagedTransaction         : JDBC Connection [HikariProxyConnection@1004826012 wrapping conn0: url=jdbc:h2:mem:testdb user=SA] will be managed by Spring
-2025-11-01T11:22:25.667+09:00 DEBUG 42600 --- [task-api-test] [           main] c.e.t.i.m.T.findAllOrderByCreatedAt      : ==>  Preparing: SELECT id, title, description, completed, created_at, updated_at FROM tasks ORDER BY created_at ASC
-2025-11-01T11:22:25.667+09:00 DEBUG 42600 --- [task-api-test] [           main] c.e.t.i.m.T.findAllOrderByCreatedAt      : ==> Parameters: 
-2025-11-01T11:22:25.667+09:00 DEBUG 42600 --- [task-api-test] [           main] c.e.t.i.m.T.findAllOrderByCreatedAt      : <==      Total: 4
-2025-11-01T11:22:25.667+09:00 DEBUG 42600 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Releasing transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@1a3c4b3e]
-2025-11-01T11:22:25.671+09:00 DEBUG 42600 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Transaction synchronization deregistering SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@1a3c4b3e]
-2025-11-01T11:22:25.671+09:00 DEBUG 42600 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Transaction synchronization closing SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@1a3c4b3e]
+  <testcase name="testFindAllOrderByCreatedAt_ASC" classname="com.example.taskapi.infrastructure.mapper.TaskMapperTest" time="0.02">
+    <system-out><![CDATA[2025-11-01T11:37:18.268+09:00 DEBUG 45044 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Creating a new SqlSession
+2025-11-01T11:37:18.269+09:00 DEBUG 45044 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Registering transaction synchronization for SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@32c50b97]
+2025-11-01T11:37:18.269+09:00 DEBUG 45044 --- [task-api-test] [           main] o.m.s.t.SpringManagedTransaction         : JDBC Connection [HikariProxyConnection@145945436 wrapping conn0: url=jdbc:h2:mem:testdb user=SA] will be managed by Spring
+2025-11-01T11:37:18.269+09:00 DEBUG 45044 --- [task-api-test] [           main] c.e.t.i.m.T.findAllOrderByCreatedAt      : ==>  Preparing: SELECT id, title, description, completed, created_at, updated_at FROM tasks ORDER BY created_at ASC
+2025-11-01T11:37:18.269+09:00 DEBUG 45044 --- [task-api-test] [           main] c.e.t.i.m.T.findAllOrderByCreatedAt      : ==> Parameters: 
+2025-11-01T11:37:18.270+09:00 DEBUG 45044 --- [task-api-test] [           main] c.e.t.i.m.T.findAllOrderByCreatedAt      : <==      Total: 4
+2025-11-01T11:37:18.271+09:00 DEBUG 45044 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Releasing transactional SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@32c50b97]
+2025-11-01T11:37:18.278+09:00 DEBUG 45044 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Transaction synchronization deregistering SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@32c50b97]
+2025-11-01T11:37:18.278+09:00 DEBUG 45044 --- [task-api-test] [           main] org.mybatis.spring.SqlSessionUtils       : Transaction synchronization closing SqlSession [org.apache.ibatis.session.defaults.DefaultSqlSession@32c50b97]
 ]]></system-out>
   </testcase>
 </testsuite>

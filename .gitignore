@@ -56,3 +56,8 @@ nbdist/
 # H2 Database
 *.db
 *.trace.db
+
+# JaCoCo
+*.exec
+jacoco.exec
+target/site/jacoco/
